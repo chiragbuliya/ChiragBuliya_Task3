@@ -1,0 +1,57 @@
+body {
+    background-color: #d0a106;
+    border: 5px solid black;
+    margin: 5px;
+    padding: 10px;
+}
+
+.head {
+    color: darkblue;
+}
+
+#bglime {
+    background-color: lime;
+}
+
+#bglime span {
+    color: red;
+}
+
+p {
+    color: white;
+}
+
+#para {
+    color: green;
+}
+
+.highlight-paragraph {
+    color: black;
+    font-size: 1.5em;
+}
+
+h3 {
+    color: black;
+}
+
+ul {
+    color: white;
+}
+
+.link-item1 a {
+    background-color: yellow;
+    color: blue;
+}
+
+.link-item2 a {
+    background-color: blue;
+    color: white;
+}
+
+.blue-li {
+    color: blue;
+}
+
+.red-li {
+    color: red;
+}
